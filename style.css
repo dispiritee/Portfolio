@@ -1,0 +1,78 @@
+body { font-family: 'Inter', sans-serif; overflow-x: hidden; cursor: none; background: #050505; margin: 0; }
+* { cursor: none !important; }
+
+.cyber-pattern {
+    position: fixed; inset: 0; z-index: -20; background-color: #050505;
+    background-image: 
+        radial-gradient(circle at center, transparent 30%, #000 90%),
+        linear-gradient(rgba(3, 233, 244, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(3, 233, 244, 0.1) 1px, transparent 1px),
+        linear-gradient(rgba(217, 3, 244, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(217, 3, 244, 0.05) 1px, transparent 1px);
+    background-size: 100% 100%, 60px 60px, 60px 60px, 20px 20px, 20px 20px;
+    animation: cyber-move 10s linear infinite;
+}
+
+@keyframes cyber-move {
+    0% { background-position: 0 0, 0 0, 0 0, 0 0, 0 0; }
+    100% { background-position: 0 0, 60px 60px, 60px 60px, 40px 40px, 40px 40px; }
+}
+
+.glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.1); transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), background 0.3s; }
+.badge-red { background: rgba(239, 68, 68, 0.1); color: #f87171; border: 1px solid rgba(239, 68, 68, 0.2); }
+.badge-green { background: rgba(34, 197, 94, 0.1); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.2); }
+
+#cursor-arrow { position: fixed; top: 0; left: 0; pointer-events: none; z-index: 10000; width: 20px; height: 20px; transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1); will-change: transform; }
+#cursor-outline { 
+    position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9999; width: 40px; height: 40px; 
+    border: 1.5px solid rgba(255, 255, 255, 0.4); border-radius: 50%; 
+    transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1), height 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-radius 0.4s, background 0.4s;
+    will-change: transform;
+}
+
+@keyframes blob-bounce {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(20px, -30px) scale(1.05); }
+}
+.animate-blob { animation: blob-bounce 8s infinite ease-in-out; }
+
+#page-transition {
+    position: fixed; inset: 0; background: #000; z-index: 99999;
+    pointer-events: none; opacity: 1; transition: opacity 0.6s ease-in-out;
+}
+
+.btn-download {
+    background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+    color: #fff;
+    box-shadow: 0 10px 25px -5px rgba(34, 197, 94, 0.4);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-download:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 30px -5px rgba(34, 197, 94, 0.6);
+    filter: brightness(1.1);
+}
+
+.tilt-container {
+    perspective: 1000px; /* Глубина 3D сцены */
+}
+
+.tilt-card {
+    transition: transform 0.1s ease-out;
+    transform-style: preserve-3d;
+    will-change: transform;
+}
+
+.tilt-card img {
+    transform: translateZ(50px); /* Выносит картинку "вперед" из стекла */
+    display: block;
+}
+
+.select-none {
+    -webkit-user-drag: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+}

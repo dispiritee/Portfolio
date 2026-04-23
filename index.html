@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ah0ska | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#050505] text-slate-200 selection:bg-blue-500/30 relative">
+    <div id="page-transition"></div>
+    <div class="cyber-pattern"></div>
+    <div id="cursor-arrow">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5.5 3.21V20.87C5.5 21.34 6.03 21.6 6.4 21.31L11.69 17.15C11.88 17.01 12.11 16.93 12.35 16.93H18.82C19.34 16.93 19.61 16.32 19.26 15.94L5.94 2.87C5.6 2.54 5.5 2.76 5.5 3.21Z" fill="white" stroke="black" stroke-width="0.5"/></svg>
+    </div>
+    <div id="cursor-outline"></div>
+
+    <div class="fixed inset-0 -z-10">
+        <div class="absolute top-0 -left-10 w-96 h-96 bg-blue-600 rounded-full mix-blend-screen filter blur-[140px] opacity-10 animate-blob"></div>
+        <div class="absolute bottom-0 -right-10 w-96 h-96 bg-purple-600 rounded-full mix-blend-screen filter blur-[140px] opacity-10 animate-blob" style="animation-delay: 3s"></div>
+    </div>
+
+    <nav class="fixed w-full z-50 px-6 py-4">
+        <div class="max-w-5xl mx-auto flex justify-center items-center glass rounded-2xl px-6 py-3 relative">
+            <span class="font-semibold tracking-[0.3em] p-1 rounded-md text-xl italic uppercase magnetic hover:text-blue-400 transition-all duration-500">
+                ah0ska
+            </span>
+        </div>
+    </nav>
+
+    <section class="pt-48 pb-20 px-6">
+        <div class="max-w-5xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-white to-slate-500 bg-clip-text text-transparent">Привет, я ah0ska.</h1>
+            <p class="text-xl text-slate-400 max-w-xl">Начинающий разработчик, имеющий проекты за спиной.</p>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 px-6">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-2xl font-semibold mb-12 flex items-center gap-4 text-slate-500 uppercase tracking-widest text-sm">Проекты <span class="h-px flex-1 bg-slate-800"></span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <a href="schoolar.html" class="glass p-8 rounded-[2rem] flex flex-col justify-between magnetic block">
+                    <div>
+                        <div class="flex justify-between items-start mb-6">
+                            <span class="text-[10px] font-mono text-slate-500 tracking-widest">WPF / C#</span>
+                            <span class="badge-green text-[10px] px-3 py-1 rounded-full uppercase font-bold tracking-tighter">Новое</span>
+                        </div>
+                        <div class="flex items-center gap-4 mb-4">
+                            <img src="assets/SchoolarIco.png" alt="Icon" class="w-10 h-10 rounded-lg object-cover" draggable="false">
+                            <h3 class="text-2xl font-semibold">Schoolar Launcher</h3>
+                        </div>
+                        <p class="text-slate-400 text-sm leading-relaxed">Лаунчер, для школьного сервера.</p>
+                    </div>
+                </a>
+
+                <a href="https://modrinth.com/mod/refabricated-menu" class="glass p-8 rounded-[2rem] flex flex-col justify-between magnetic block">
+                    <div>
+                        <div class="flex justify-between items-start mb-6">
+                            <span class="text-[10px] font-mono text-slate-500 tracking-widest">Java</span>
+                        </div>
+                        <div class="flex items-center gap-4 mb-4">
+                            <img src="assets/RefMenIco.png" alt="Icon" class="w-10 h-10 rounded-lg object-cover" draggable="false">
+                            <h3 class="text-2xl font-semibold">Refabricated Menu</h3>
+                        </div>
+                        <p class="text-slate-400 text-sm leading-relaxed">Модификация для Minecraft, изменяющая экран загрузки и фон главного меню.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

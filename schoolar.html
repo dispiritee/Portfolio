@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schoolar Launcher | ah0ska</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#050505] text-slate-200 selection:bg-blue-500/30">
+
+    <div id="page-transition"></div>
+    <div class="cyber-pattern"></div>
+
+    <div id="cursor-arrow">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M5.5 3.21V20.87C5.5 21.34 6.03 21.6 6.4 21.31L11.69 17.15C11.88 17.01 12.11 16.93 12.35 16.93H18.82C19.34 16.93 19.61 16.32 19.26 15.94L5.94 2.87C5.6 2.54 5.5 2.76 5.5 3.21Z" fill="white" stroke="black" stroke-width="0.5"/>
+        </svg>
+    </div>
+    <div id="cursor-outline"></div>
+
+    <nav class="fixed w-full z-50 px-6 py-4">
+        <div class="max-w-5xl mx-auto flex justify-between items-center glass rounded-2xl px-6 py-3">
+            <a href="index.html" class="p-2 rounded-md font-semibold tracking-tighter text-xl italic magnetic transition-all duration-300">← Назад</a>
+            <span class="text-sm font-medium text-slate-500 font-mono tracking-widest uppercase">Schoolar Launcher</span>
+        </div>
+    </nav>
+
+    <main class="pt-40 pb-20 px-6">
+        <div class="max-w-3xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">
+                <h1 class="text-5xl md:text-6xl font-bold bg-gradient-to-r from-white to-orange-400 bg-clip-text text-transparent">
+                    Schoolar Launcher
+                </h1>
+                <a href="#" class="btn-download magnetic px-8 py-4 rounded-2xl font-bold uppercase tracking-widest text-sm flex items-center gap-3">
+                    <span>Скачать</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                </a>
+            </div>
+
+            <div class="tilt-container mb-16">
+                <div class="tilt-card glass p-2 rounded-[2.5rem]">
+                    <img src="assets/schoolar.png" alt="Schoolar Preview" draggable="false" class="w-full h-auto rounded-[2rem] shadow-2xl select-none">
+                </div>
+            </div>
+
+            <div class="glass p-8 md:p-10 rounded-[2.5rem] mb-12 relative overflow-hidden">
+                <p class="text-xl text-slate-300 leading-relaxed mb-8 relative z-10">
+                    Забудь про сторонние лаунчеры. <span class="text-blue-400">Schoolar</span> — это ультимативное решение, чтобы поиграть на нашем сервере. 
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm relative z-10">
+                    <div class="p-5 rounded-2xl bg-white/5 border border-white/10">
+                        <span class="block text-blue-400 font-bold mb-1 uppercase text-[10px] tracking-widest">Версия Minecraft</span>
+                        1.21.10
+                    </div>
+                    <div class="p-5 rounded-2xl bg-white/5 border border-white/10">
+                        <span class="block text-green-400 font-bold mb-1 uppercase text-[10px] tracking-widest">Загрузчик модов</span>
+                        Fabric
+                    </div>
+                </div>
+            </div>
+            
+            <div class="space-y-10">
+                <h2 class="text-2xl font-semibold mb-6 flex items-center gap-3">
+                    <span class="w-8 h-px bg-blue-500"></span>
+                    Что по функционалу?
+                </h2>
+                <ul class="grid grid-cols-1 gap-4 text-slate-400">
+                    <li class="flex items-start gap-4 p-4 rounded-xl hover:bg-white/5 transition-all duration-300">
+                        <span class="text-blue-500 mt-1">✦</span>
+                        <span>Автоматическое скачивание игры, а также базовых модов.</span>
+                    </li>
+                    <li class="flex items-start gap-4 p-4 rounded-xl hover:bg-white/5 transition-all duration-300">
+                        <span class="text-blue-500 mt-1">✦</span>
+                        <span>Удобная система профилей. Придумал ник и заходи - играй.</span>
+                    </li>
+                    <li class="flex items-start gap-4 p-4 rounded-xl hover:bg-white/5 transition-all duration-300">
+                        <span class="text-blue-500 mt-1">✦</span>
+                        <span>Лаунчер написан легко, так, что даже старый компьютер его запустит.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
