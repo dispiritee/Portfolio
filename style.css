@@ -76,3 +76,18 @@ body { font-family: 'Inter', sans-serif; overflow-x: hidden; cursor: none; backg
     -webkit-user-select: none;
     -ms-user-select: none;
 }
+
+@media (pointer: coarse) {
+    #cursor-arrow, 
+    #cursor-outline {
+        display: none !important;
+    }
+    
+    * {
+        cursor: auto !important; /* Возвращаем стандартный тап на телефоне */
+    }
+    
+    .tilt-card {
+        transform: none !important; /* На мобилках 3D наклон часто мешает скроллу */
+    }
+}
